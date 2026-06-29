@@ -1,0 +1,28 @@
+{
+  "doc_type": "report",
+  "title": "Q2 2026 Performance Report",
+  "theme": { "primary": "#0B5FA5" },
+  "sheets": [
+    {
+      "name": "Summary",
+      "kpis": [
+        { "label": "Total Revenue", "value": 451264.59 },
+        { "label": "Active Clients", "value": 38 },
+        { "label": "Avg Deal Size", "value": 11875.38 }
+      ],
+      "tables": [
+        {
+          "title": "Revenue by Region",
+          "columns": ["Region", "Q1", "Q2"],
+          "rows": [
+            ["APAC", 120000.50, 138000.75],
+            ["EMEA", 98000.00, 110250.25],
+            ["Americas", 142000.30, 151013.29]
+          ],
+          "total_row": true,
+          "chart": true
+        }
+      ]
+    }
+  ]
+}

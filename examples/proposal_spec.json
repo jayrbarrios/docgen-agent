@@ -1,0 +1,39 @@
+{
+  "doc_type": "proposal",
+  "title": "On-Prem AI Infrastructure Proposal",
+  "subtitle": "Private multi-model AI for Acme Corp",
+  "theme": { "primary": "#0B5FA5" },
+  "meta": [
+    { "label": "Prepared for", "value": "Acme Corp — IT Steering Committee" },
+    { "label": "Prepared by", "value": "Jay-R Barrios" },
+    { "label": "Date", "value": "June 2026" }
+  ],
+  "sections": [
+    {
+      "heading": "Executive Summary",
+      "body": "Acme can run a private, multi-model AI assistant entirely on-premises, keeping sensitive data inside the network boundary.\n\nThis proposal outlines the architecture, rollout, and expected benefits over a cloud-only approach."
+    },
+    {
+      "heading": "Proposed Approach",
+      "body": "A single endpoint routes each request to the most suitable local model.",
+      "bullets": [
+        "Fast tier for everyday chat and quick lookups",
+        "Coding tier for engineering tasks",
+        "Reasoning tier for analysis and planning",
+        "Vision tier for screenshots, charts, and scanned documents"
+      ]
+    },
+    {
+      "heading": "Indicative Investment",
+      "body": "Estimated one-time and recurring costs for a single-box deployment:",
+      "table": {
+        "columns": ["Item", "One-time (USD)", "Annual (USD)"],
+        "rows": [
+          ["Hardware (AI box)", "4000", "0"],
+          ["Setup & integration", "2500", "0"],
+          ["Maintenance", "0", "1200"]
+        ]
+      }
+    }
+  ]
+}

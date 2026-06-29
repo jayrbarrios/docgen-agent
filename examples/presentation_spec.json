@@ -1,0 +1,22 @@
+{
+  "doc_type": "presentation",
+  "title": "ChatGB10 Overview",
+  "theme": { "primary": "#0B5FA5" },
+  "slides": [
+    { "layout": "title", "title": "ChatGB10", "subtitle": "A private multi-model AI router for the GB10" },
+    { "layout": "bullets", "title": "Why on-prem", "bullets": [
+        "Nothing leaves your network",
+        "One endpoint, the right model answers",
+        "Document Q&A and a private knowledge base",
+        "Now with see, listen, and talk"
+      ] },
+    { "layout": "section", "title": "How it works" },
+    { "layout": "table", "title": "The four tiers", "columns": ["Tier", "Model", "Best for"], "rows": [
+        ["fast", "llama3.2", "Chat, quick facts"],
+        ["coder", "qwen3-coder", "Code & debugging"],
+        ["brain", "gpt-oss:120b", "Reasoning & analysis"],
+        ["vision", "qwen2.5vl", "Images & screenshots"]
+      ] },
+    { "layout": "closing", "title": "Thank you", "subtitle": "github.com/jayrbarrios/local-llm-router" }
+  ]
+}
